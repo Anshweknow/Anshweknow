@@ -1,267 +1,69 @@
-<h1 align="center">
-Hi 👋 I'm Ansh Kulshreshtha
-</h1>
-
-<h3 align="center">
-Software Engineer • AI Developer • Full Stack Developer
-</h3>
-
-<p align="center">
-Building AI-powered applications, scalable backend systems, and developer tools.
-</p>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/ansh-kulshreshtha">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
-
-<a href="mailto:yourmail@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<a href="https://github.com/Anshweknow">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-</p>
-
----
-
-# 👨‍💻 About Me
-
-🎓 B.E. in Information Science & Engineering
-
-💡 Passionate about Backend Development, Artificial Intelligence, and Full-Stack Engineering.
-
-🚀 Building production-ready applications using Java, MERN Stack, Python, and modern AI technologies.
-
-🚀 Interested in
-
-- Backend Development
-- Artificial Intelligence
-- Machine Learning
-- System Design
-- SaaS Products
-
-💡 Currently building
-
-- AI Interview Platform
-- PlacementHub
-- Speech Intelligence Systems
-
-🌱 Currently learning
-
-- Docker
-- Kubernetes
-- AWS
-- System Design
-
-⚡ Fun fact
-
-I enjoy turning ideas into production-ready products.
-
----
-
-# 🚀 Featured Projects
-
-## 🎯 PlacementHub
-
-AI-powered Placement Management Platform
-
-✔ Resume Screening
-
-✔ Student Dashboard
-
-✔ HR Dashboard
-
-✔ JWT Authentication
-
-✔ MERN Stack
-
-🔗 Live Demo
-
-🔗 Repository
-
----
-
-## 🎤 Nexus Omega
-
-Speech Intelligence Platform
-
-Features
-
-- Speech Recognition
-- Emotion Detection
-- Translation
-- AI Report Generation
-- Text-to-Speech
-
-Tech
-
-Python • Whisper • Transformers • PyTorch • HuggingFace
-
----
-
-## 💼 AI Interview Platform
-
-Mock Interview Platform powered by AI
-
-Features
-
-- AI Generated Questions
-- Live Coding IDE
-- Firebase Authentication
-- Gemini API
-- OpenAI Integration
-
----
-
-## 📊 Financial Reconciliation Dashboard
-
-Enterprise Dashboard
-
-Features
-
-- CSV Processing
-- Financial Analytics
-- Interactive Charts
-- React
-- TypeScript
-
----
-
-# 💻 Tech Stack
-
-### Languages
-
-Java
-
-C++
-
-JavaScript
-
-TypeScript
-
-Python
-
-SQL
-
-### Frontend
-
-React
-
-Next.js
-
-HTML
-
-CSS
-
-Tailwind CSS
-
-Bootstrap
-
-### Backend
-
-Node.js
-
-Express.js
-
-REST APIs
-
-JWT
-
-### Database
-
-MongoDB
-
-MySQL
-
-Firebase
-
-### AI / ML
-
-PyTorch
-
-Transformers
-
-Whisper
-
-Wav2Vec2
-
-Gemini API
-
-OpenAI API
-
-Hugging Face
-
-### Tools
-
-Git
-
-GitHub
-
-Docker
-
-Linux
-
-VS Code
-
-Postman
-
-Vercel
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=Anshweknow&show_icons=true&theme=tokyonight"/>
-
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshweknow&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img
-src="https://github-readme-streak-stats.herokuapp.com/?user=Anshweknow&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Anshweknow&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🤝 Connect with Me
-
-LinkedIn
-
-GitHub
-
-Email
-
-Always open to collaborating on
-
-✔ AI Projects
-
-✔ Full Stack Projects
-
-✔ Open Source
-
-✔ Backend Systems
+<img src="assets/hero.svg" width="100%" alt="Ansh Kulshreshtha — Software Engineer"/>
+
+**Full Stack Developer · Java &amp; Backend Developer · Applied AI Enthusiast**
+
+I build web applications and Java backends. I’m especially interested in how people use AI to practice interviews and understand their speech.
+
+**Open to software engineering opportunities** · B.E. in Information Science and Engineering, Sir M. Visvesvaraya Institute of Technology, Bengaluru.
+
+<a href="https://www.linkedin.com/in/ansh-kulshreshtha/"><img src="assets/linkedin.svg" alt="LinkedIn"/></a> <a href="https://github.com/Anshweknow"><img src="assets/github.svg" alt="GitHub"/></a> <a href="https://leetcode.com/u/AlphaAnsh/"><img src="assets/leetcode.svg" alt="LeetCode"/></a>
+
+## Featured projects
+
+<table width="100%">
+<tr><td>
+<h3>PlacementHub · Campus recruitment platform</h3>
+<p><strong>Flagship project</strong> · Students manage résumés, take skill assessments and review test history. Recruiters discover candidates and compare assessment results in a separate dashboard. JWT authentication protects both workflows.</p>
+<p><code>MongoDB</code> <code>Express</code> <code>React</code> <code>Node.js</code> <code>JWT</code></p>
+<a href="https://placement-hub-silk.vercel.app/"><img src="assets/live-demo.svg" alt="Live demo"/></a> <a href="https://github.com/Anshweknow/PlacementHub"><img src="assets/private-source.svg" alt="Private source"/></a>
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+<h3>Nexus Omega · Speech intelligence</h3>
+<p>Whisper transcribes speech and Wav2Vec2 detects emotion. Speakers can translate transcripts, review speaking pace and filler words, and download a PDF report.</p>
+<p><code>Python</code> <code>Flask</code> <code>Whisper</code> <code>Wav2Vec2</code> <code>PyTorch</code></p>
+<a href="https://github.com/Anshweknow/Nexus-Omega"><img src="assets/repository.svg" alt="Repository"/></a>
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+<h3>AI Interview Platform</h3>
+<p>A collaborative project hosted by <strong>Shreyansha790</strong>. Candidates practice AI-assisted technical interviews, solve problems in a live coding editor and receive an evaluation.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Firebase</code> <code>Gemini</code></p>
+<a href="https://interview-ruddy-eight.vercel.app/"><img src="assets/live-demo.svg" alt="Live demo"/></a> <a href="https://github.com/Shreyansha790/Interview"><img src="assets/private-source.svg" alt="Private source"/></a>
+</td></tr>
+</table>
+
+<table width="100%">
+<tr><td>
+<h3>Financial Reconciliation Dashboard</h3>
+<p>A deterministic matching engine compares order and payment CSVs. Finance teams can inspect missing payments, amount mismatches and partial refunds, then export discrepancies for review.</p>
+<p><code>React</code> <code>TypeScript</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+<a href="https://github.com/Anshweknow/financial-reconciliation-dashboard"><img src="assets/repository.svg" alt="Repository"/></a>
+</td></tr>
+</table>
+
+## Technical toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | `Java` `JavaScript` `TypeScript` `Python` `C` `C++` `SQL` |
+| Frontend | `React` `Vite` `Next.js` `HTML` `CSS` `Bootstrap` `Tailwind CSS` |
+| Backend | `Spring Boot` `Spring MVC` `Hibernate` `JPA` `JDBC` `Node.js` `Express` `REST APIs` `JWT` |
+| Databases | `MongoDB` `MySQL` `PostgreSQL` `Oracle` `Firebase` |
+| AI / ML | `PyTorch` `Hugging Face` `Whisper` `Wav2Vec2` `Transformers` `Gemini API` `OpenAI API` |
+| Cloud & tools | `Git` `GitHub` `Postman` `Maven` `Vercel` `Linux` `VS Code` |
+| Learning | `AWS` `Docker` `Kubernetes` `System design` |
+
+## Experience
+
+**Software Intern · PAT Technologies Pvt. Ltd.** · Four months
+
+I practiced programming and database fundamentals in a team development workflow. I learned how debugging, testing and writing maintainable code fit into the software development life cycle.
+
+## GitHub activity
+
+[![GitHub statistics, streaks, languages and weekly contribution activity](assets/activity.svg)](https://github.com/Anshweknow?tab=overview)
