@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 264" role="img" aria-labelledby="title">
+  <title id="title">Ansh Kulshreshtha — Software Engineer</title>
+  <defs>
+    <radialGradient id="sky" cx="80%" cy="45%" r="65%">
+      <stop stop-color="#213474"/><stop offset="1" stop-color="#080f21"/>
+    </radialGradient>
+    <linearGradient id="arc" gradientUnits="userSpaceOnUse" x1="-115" x2="115">
+      <stop stop-color="#5ef5ff"/><stop offset=".5" stop-color="#558aff"/><stop offset="1" stop-color="#b884ff"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#96caff" opacity=".18"/>
+    </pattern>
+    <ellipse id="ring" rx="116" ry="48" fill="none" stroke="url(#arc)" stroke-width="1.7"/>
+    <g id="coil">
+      <use href="#ring"/><use href="#ring" transform="rotate(8)"/>
+      <use href="#ring" transform="rotate(16)"/><use href="#ring" transform="rotate(24)"/>
+    </g>
+    <clipPath id="type"><rect class="reveal" x="48" y="161" width="350" height="45"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { animation: typing 1.8s steps(17) both }
+      @keyframes typing { from { width: 0 } to { width: 307px } }
+    }
+  </style>
+  <rect width="960" height="264" rx="20" fill="url(#sky)"/>
+  <rect x="600" width="350" height="260" fill="url(#dots)"/>
+  <g transform="translate(785 132) rotate(-42)">
+    <use href="#coil"/><use href="#coil" transform="rotate(32)"/>
+    <use href="#coil" transform="rotate(64)"/><use href="#coil" transform="rotate(96)"/>
+    <use href="#coil" transform="rotate(128)"/><use href="#coil" transform="rotate(160)"/>
+    <circle cx="-116" r="5" fill="#84ffff"/><circle cx="116" r="5" fill="#e2caff"/>
+  </g>
+  <path d="M50 66h48m10 0h18m10 0h6" stroke="#58e5fa" stroke-width="5"/>
+  <text x="46" y="140" font-family="Arial,sans-serif" font-size="60" font-weight="700" fill="#f4f8ff" letter-spacing="-2">Ansh Kulshreshtha</text>
+  <text x="48" y="194" font-family="monospace" font-size="30" fill="#69e8ff" clip-path="url(#type)">Software Engineer</text>
+</svg>
